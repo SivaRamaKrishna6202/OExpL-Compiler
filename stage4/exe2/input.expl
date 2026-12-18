@@ -1,0 +1,14 @@
+decl
+    int a,*b;
+   str p, *q;
+enddecl
+
+begin
+    a = 10;
+    b = &a;
+    *b=*b+1;
+    write(a);
+    p = "Hello, World!";
+    q = &p;
+    write(*q);
+end;

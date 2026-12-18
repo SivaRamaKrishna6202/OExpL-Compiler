@@ -1,0 +1,21 @@
+decl
+  tuple pair (int value) a;
+  int readPair(pair p);
+  int arr[2][3];
+enddecl
+
+int readPair(pair p)
+{
+  begin
+    return p.value;
+  end
+}
+
+int main()
+{
+  begin
+    a.value = 15;
+    write(readPair(a));
+    return 0;
+  end
+}
